@@ -6,8 +6,8 @@ toolchain go1.26.11
 
 require (
 	contrib.go.opencensus.io/exporter/jaeger v0.2.1
-	github.com/LFDT-Iguazu/iguazu-consensus v0.1.0
-	github.com/LFDT-Iguazu/iguazu-types v0.3.0
+	github.com/LFDT-Iguazu/iguazu-consensus v0.2.0
+	github.com/LFDT-Iguazu/iguazu-types v0.4.0
 	github.com/MariusVanDerWijden/FuzzyVM v0.0.0-20220304110512-764253afa8c2
 	github.com/aristanetworks/goarista v0.0.0-20200805130819-fd197cf57d96
 	github.com/bazelbuild/rules_go v0.42.0
@@ -34,7 +34,7 @@ require (
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.0.1
 	github.com/hashicorp/golang-lru v0.5.5-0.20210104140557-80c98217689d
 	github.com/herumi/bls-eth-go-binary v0.0.0-20210917013441-d37c07cfda4e
-	github.com/holiman/uint256 v1.2.4
+	github.com/holiman/uint256 v1.3.2
 	github.com/ianlancetaylor/cgosymbolizer v0.0.0-20200424224625-be1b05b0b279
 	github.com/ipfs/go-log/v2 v2.5.1
 	github.com/joonix/log v0.0.0-20200409080653-9c1d2ceb5f1d
@@ -67,7 +67,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/status-im/keycard-go v0.2.0
 	github.com/stretchr/testify v1.12.1
-	github.com/supranational/blst v0.3.16
+	github.com/supranational/blst v0.3.17
 	github.com/thomaso-mirodin/intmath v0.0.0-20160323211736-5dc6d854e46e
 	github.com/trailofbits/go-mutexasserts v0.0.0-20250514102930-c1f3d2e37561
 	github.com/tyler-smith/go-bip39 v1.1.0
