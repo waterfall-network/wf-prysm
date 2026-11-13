@@ -5,12 +5,13 @@ stages:
   - release
 
 variables:
-  # gwat is the license-separated fork wf-go-ethereum. Its module path (.../gwat)
-  # differs from its repo URL, so it cannot be resolved via the module proxy — CI
-  # clones it next to this repo and go.mod keeps a local `replace` pointing there.
-  # Set WF_GOETH_TAG to the wf-go-ethereum release tag or branch (override via a
-  # CI/CD variable). Tags up to v0.1.0 predate the iguazu-* module rename.
-  WF_GOETH_TAG: "main"
+  # gwat is the license-separated fork wf-go-ethereum (module path .../gwat).
+  # go.mod keeps a local `replace` to ../wf-go-ethereum, and CI clones the fork
+  # there. WF_GOETH_TAG pins the wf-go-ethereum release tag, so that a build of a
+  # given commit always uses the same fork code; bump it when this repo needs a
+  # newer fork release (override via a CI/CD variable only for testing). Tags up
+  # to v0.1.0 predate the iguazu-* module rename.
+  WF_GOETH_TAG: "v0.2.0"
 
 # Dependency setup shared by every job that compiles Go (lint, test, build).
 .go_deps: &go_deps |-
